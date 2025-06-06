@@ -13,6 +13,38 @@
 .post__body > img {
     border-radius: 20px;
 }
+.post__timestamp {
+  font-size: 0.75rem;
+  color: gray;
+  margin-top: 4px;
+}
+
+.post__replyForm {
+  display: flex;
+  margin-top: 10px;
+}
+
+.post__replyInput {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+.post__replyButton {
+  background-color: #1da1f2;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.post__replyButton:hover {
+  background-color: #0d8de5;
+}
+
 
 .post__Footer {
     display: flex;
